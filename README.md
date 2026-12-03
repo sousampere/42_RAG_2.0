@@ -7,6 +7,9 @@ A 42 project made by gtourdia, about creating a RAG.
 
 ![42Mulhouse](https://github.com/sousampere/sousampere/blob/main/assets/RAG_banner.png?raw=true)
 
+![Preview](https://github.com/sousampere/sousampere/blob/main/assets/rag.png?raw=true)
+
+
 </div>
 
 # 📝​ Description
